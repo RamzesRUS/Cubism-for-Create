@@ -1,6 +1,6 @@
 🌐 [English](README.md) | **Russian**
 
-# Cubism for Create (неофициальный порт для 1.21.1 neoforge) - v1.0.0
+# Cubism for Create (неофициальный порт для 1.21.1 NeoForge) - v1.0.0
 
 Неофициальный бэкпорт кубического планетарного мода **Cubism 0.5.1-beta** на **Minecraft 1.21.1 (NeoForge 21.1.268 / Java 21)**.
 *
