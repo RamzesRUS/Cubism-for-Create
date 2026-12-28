@@ -1,4 +1,4 @@
-🌐 [Русский](README.md) | **English**
+🌐 **English** | [Русский](README.md)
 
 # Cubism for Create (unofficial port for 1.21.1 NeoForge) - v1.0.0
 
