@@ -37,5 +37,7 @@ An unofficial backport of the cubic planetary world mod **Cubism 0.5.1-beta** to
 * **v3.0.0 (Contraptions & Airships):** Integration with Create and Create Aeronautics / Valkyrien Skies 2. Maybe I will even fix the bugs by then.
 * **v3.5.0 – 4.0.0:** Bug fixes. Officially. Maybe.
 * **v5.0.0+:** Adding something brand new...
-
 **The roadmap is subject to change!**
+
+## Download
+* Check the tags in the "Releases" tab
