@@ -6,8 +6,8 @@
 *
 
 ## Авторы и благодарности
-* Этот порт не мог бы существовать без оригинального мода **Cubism 0.5.1 beta** от **Coolpick** (https://www.curseforge.com/minecraft/mc-mods/cubism)
-* Также отдельная благодарность **SAED2906** с его первым портом оригинального **Cubism 0.4** на 1.21.1 (https://www.curseforge.com/minecraft/mc-mods/celestialcubism)
+* Этот порт не мог бы существовать без оригинального мода **Cubism 0.5.1 beta** от **Coolpick** ([https://curseforge.com](https://www.curseforge.com/minecraft/mc-mods/cubism))
+* Также отдельная благодарность **SAED2906** с его первым портом оригинального **Cubism 0.4** на 1.21.1 ([https://curseforge.com](https://www.curseforge.com/minecraft/mc-mods/cubism))
 * Не могу упомянуть и **модели Gemini** (**двух исполнителей-оркестраторов** и бесчисленного множества кодеров, которых я менял после каждой новой просьбы исправить код), которые смогли выполнить эту колоссальную работу при жалкой подписке Google AI Pro...
 
 ## Что работает в v1.0.0
