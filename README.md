@@ -5,8 +5,8 @@
 An unofficial backport of the cubic planetary world mod **Cubism 0.5.1-beta** to **Minecraft 1.21.1 (NeoForge 21.1.268 / Java 21)**.
 
 ## Credits & Acknowledgements
-* This port could not exist without the original mod **Cubism 0.5.1 beta** by **Coolpick** (https://curseforge.com)
-* Special thanks as well to **SAED2906** for the first port of the original **Cubism 0.4** to 1.21.1 (https://curseforge.com)
+* This port could not exist without the original mod **Cubism 0.5.1 beta** by **Coolpick** ([https://curseforge.com](https://www.curseforge.com/minecraft/mc-mods/cubism))
+* Special thanks as well to **SAED2906** for the first port of the original **Cubism 0.4** to 1.21.1 ([https://curseforge.com](https://www.curseforge.com/minecraft/mc-mods/cubism))
 * I also cannot fail to mention the **Gemini models** (**two orchestrator-executors** and countless coders that I swapped out after every single request to fix the code), who somehow pulled off this colossal amount of work on a measly Google AI Pro subscription...
 
 ## What Works in v1.0.0
